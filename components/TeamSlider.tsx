@@ -29,14 +29,6 @@ const teamMembers: TeamMember[] = [
     },
     {
         id: 2,
-        name: 'Talal Aziz',
-        title: 'Head of Operations',
-        bio: 'A results-driven operator specializing in scaling consumer brands across GCC and international markets. Talal leads operations at Raha Partners, ensuring business execution and efficiency.',
-        photo: '/images/talal-pp.jpeg',
-        linkedin: 'https://www.linkedin.com/in/talal-aziz-381608119/',
-    },
-    {
-        id: 3,
         name: 'Faiz Mohammed Khan',
         title: 'Digital Solution Architect (Web & E-Commerce)',
         bio: 'Faiz leads technology and digital execution at Raha Partners, overseeing web development, automation, and SEO. He ensures projects transition from strategy to launch with scalable performance.',
@@ -44,7 +36,7 @@ const teamMembers: TeamMember[] = [
         linkedin: 'https://www.linkedin.com/in/fmk96/',
     },
     {
-        id: 4,
+        id: 3,
         name: 'Carol Rodrigues',
         title: 'Head of Admin',
         bio: 'With over 10 years of administrative experience, Carol leads hiring and core operations at Raha Partners. She ensures smooth business functions and efficient management across the organization.',
@@ -52,7 +44,7 @@ const teamMembers: TeamMember[] = [
         linkedin: 'https://www.linkedin.com/in/carolrodrigues21/',
     },
     {
-        id: 5,
+        id: 4,
         name: 'Zeeshan Ali',
         title: 'Head of International Business',
         bio: 'With over 6 years of experience in European markets, Zeeshan leads international business expansion for Raha Partners. He is responsible for growing the company\'s global footprint and presence.',
