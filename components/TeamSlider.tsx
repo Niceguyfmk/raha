@@ -37,14 +37,6 @@ const teamMembers: TeamMember[] = [
     },
     {
         id: 3,
-        name: 'Carol Rodrigues',
-        title: 'Head of Admin',
-        bio: 'With over 10 years of administrative experience, Carol leads hiring and core operations at Raha Partners. She ensures smooth business functions and efficient management across the organization.',
-        photo: '/images/carol-pp.png',
-        linkedin: 'https://www.linkedin.com/in/carolrodrigues21/',
-    },
-    {
-        id: 4,
         name: 'Zeeshan Ali',
         title: 'Head of International Business',
         bio: 'With over 6 years of experience in European markets, Zeeshan leads international business expansion for Raha Partners. He is responsible for growing the company\'s global footprint and presence.',
