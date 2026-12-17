@@ -3,7 +3,7 @@ import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Raha Partners | B2C Services",
+  title: "Raha Partners | Retail & Ecommerce",
   description: "Bespoke B2C solutions for modern businesses.",
 };
 
