@@ -300,10 +300,11 @@ export default function FooterContact() {
                 {/* ── FOOTER BOTTOM ───────────────────────────────────── */}
                 <div className="xl:col-span-2 bg-bg-footer-card rounded-xl p-8 flex flex-col md:flex-row justify-between items-center gap-8 border border-white/5">
                     <div className="text-[#888891] text-sm text-center md:text-left">
-                        <p className="mb-2">2025 © Raha Partners. All rights reserved.</p>
+                        <p className="mb-2">© 2026 Sentry FZ-LLC. All rights reserved.</p>
                         <p className="max-w-md text-[13px] leading-relaxed">
-                            <strong className="text-[#c0c0c0]">Raha Partners</strong>, Registered in United Arab Emirates, specializes in GCC market entry, distribution, and marketplace operations for global consumer brands.
+                            <strong className="text-[#c0c0c0]">Raha Partners</strong> is a brand of Sentry FZ-LLC, registered in the United Arab Emirates. We specialize in GCC market entry, distribution, and marketplace operations for global consumer brands.
                         </p>
+                        <p className="max-w-md text-[13px] leading-relaxed mt-2">Sentry FZ-LLC · Licence No. 7014683 · Al Hamra Industrial Zone-FZ, Ras Al Khaimah, UAE</p>
                     </div>
 
                     <div className="flex gap-6 items-center">
