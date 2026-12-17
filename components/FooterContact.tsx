@@ -169,8 +169,8 @@ export default function FooterContact() {
                                 <span className="text-[22px] font-medium">Office</span>
                             </motion.div>
                             <motion.p className="text-[18px] text-text-muted leading-relaxed" variants={fadeInUp}>
-                                2001 Grosvenor Business Tower, Barsha Heights<br />
-                                <strong className="text-text-dim">Dubai, UAE</strong>
+                                FDBC3459, Compass Building, Al Shohada Road, Al Hamra Industrial Zone-FZ<br />
+                                <strong className="text-text-dim">Ras Al Khaimah, UAE</strong>
                             </motion.p>
                         </motion.div>
                     </motion.div>
